@@ -1,0 +1,48 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Competition Data & Submissions (Do Not Commit)
+train.csv
+test.csv
+sample_submission.csv
+submission*.csv
+data/
+
+# Saved Model Artifacts & Arrays
+artifacts_v3/
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.cbm
+*.ubj
+
+# ML Framework Temp Directories & Logs
+catboost_info/
+lightning_logs/
+mlruns/
+*.log
+
+# OS & Editor Junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
